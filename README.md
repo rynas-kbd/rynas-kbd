@@ -30,7 +30,7 @@ Currently building things with **AI, software and a lot of trial and error.**
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,react,nextjs,supabase,git&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,js,ts,react,nextjs,supabase,git,claude&theme=dark" />
 
 </div>
 
